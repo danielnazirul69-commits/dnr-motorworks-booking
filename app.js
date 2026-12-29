@@ -13,10 +13,7 @@ const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
 dateInput.min = localToday;
 
 // Contoh waktu operasi. Ubah senarai ini mengikut waktu operasi sebenar bengkel.
-["09:00","10:00","11:00","12:00","14:00","15:00","16:00","17:00"].forEach(t => {
-  const option = document.createElement("option");
-  option.value = t; option.textContent = t; timeSelect.append(option);
-});
+
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
