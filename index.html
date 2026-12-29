@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>DNR Motorworks | Online Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="DNR Motorworks - Home"><img src="assets/dnr-motorworks-original-logo.png" alt="Logo asal DNR Motorworks"></a>
+  <nav><a href="#services">Services</a><a href="#booking">Book Now</a><a class="nav-admin" href="admin.html">Admin</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">AUTOMOTIVE SERVICE & MAINTENANCE</p>
+      <h1>KEEP YOUR<br><span>ENGINE RUNNING.</span></h1>
+      <p class="hero-text">Tempah slot servis anda dengan mudah. Pilih tarikh dan masa, kemudian tunggu pengesahan daripada pihak DNR Motorworks.</p>
+      <a class="button button-red" href="#booking">BOOK APPOINTMENT <b>↗</b></a>
+    </div>
+    <div class="hero-logo"><img src="assets/dnr-motorworks-original-logo.png" alt="Logo asal DNR Motorworks"></div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="section-heading"><p class="eyebrow">WHAT WE DO</p><h2>SERVICES <span>& MAINTENANCE</span></h2></div>
+    <div class="service-grid">
+      <article class="service-card"><span class="service-no">01</span><h3>General Service</h3><p>Penyelenggaraan berkala dan pemeriksaan asas kenderaan.</p></article>
+      <article class="service-card"><span class="service-no">02</span><h3>Engine Bay Setup</h3><p>Pemeriksaan dan kerja berkaitan ruang enjin.</p></article>
+      <article class="service-card"><span class="service-no">03</span><h3>Maintenance</h3><p>Penjagaan dan penyelenggaraan mengikut keperluan kenderaan.</p></article>
+      <article class="service-card"><span class="service-no">04</span><h3>Other Services</h3><p>Terangkan keperluan kenderaan anda dalam borang tempahan.</p></article>
+    </div>
+  </section>
+
+  <section class="section booking-section" id="booking">
+    <div class="section-heading"><p class="eyebrow">RESERVE YOUR SLOT</p><h2>BOOK AN <span>APPOINTMENT</span></h2><p class="muted">Permintaan tempahan akan berstatus Pending sehingga diluluskan oleh admin.</p></div>
+    <form id="bookingForm" class="booking-form">
+      <div class="form-grid">
+        <label>Nama penuh<input name="customerName" required maxlength="80" placeholder="Nama anda"></label>
+        <label>Nombor telefon<input name="phone" required maxlength="20" inputmode="tel" placeholder="Contoh: 0123456789"></label>
+        <label>Model kenderaan<input name="vehicle" required maxlength="80" placeholder="Contoh: Honda Civic"></label>
+        <label>Jenis servis<select name="service" required><option value="">Pilih servis</option><option>General Service</option><option>Engine Bay Setup</option><option>Maintenance</option><option>Other Services</option></select></label>
+        <label>Tarikh pilihan<input type="date" name="date" id="bookingDate" required></label>
+        <label>Masa pilihan<select name="time" required><option value="">Pilih masa</option></select></label>
+        <label class="full">Catatan tambahan<textarea name="notes" rows="4" maxlength="500" placeholder="Terangkan masalah atau servis yang diperlukan (jika ada)"></textarea></label>
+      </div>
+      <p class="form-note">* Tarikh dan masa yang dipilih ialah permintaan. Slot hanya disahkan selepas DNR Motorworks meluluskan tempahan.</p>
+      <button class="button button-red" type="submit" id="submitButton">HANTAR TEMPAHAN <b>↗</b></button>
+      <p id="formMessage" class="message" role="status"></p>
+    </form>
+  </section>
+  <section class="contact-strip"><div><p class="eyebrow">NEED HELP?</p><h2>LET'S GET IT <span>DONE.</span></h2></div><a href="tel:0138456956">013-8456956</a></section>
+</main>
+<footer><a class="brand" href="#">DNR <span>MOTORWORKS</span></a><p>© <span id="year"></span> DNR Motorworks. All rights reserved.</p></footer>
+<script type="module" src="app.js"></script>
+</body></html>
