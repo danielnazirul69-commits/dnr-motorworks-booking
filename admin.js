@@ -1,4 +1,3 @@
-
 function escapeHtml(value = "") {
   return String(value).replace(/[&<>"']/g, c => ({
     "&": "&amp;",
