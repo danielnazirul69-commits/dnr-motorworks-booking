@@ -9,3 +9,50 @@
 .hero-logo img{display:block;width:100%;height:auto;object-fit:contain}
 @media(max-width:800px){.brand img{width:155px;max-height:48px}.hero-logo{justify-self:center;max-width:560px}}
 @media(max-width:520px){.brand img{width:135px;max-height:42px}.hero-logo{width:100%}}
+/* RINGKASAN TEMPAHAN */
+.booking-summary {
+  margin: 25px 0;
+}
+
+.booking-summary h3 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.summary-card {
+  background: #19191d;
+  border: 1px solid #333;
+  padding: 18px 8px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.summary-card strong {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.summary-card span {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.summary-card.pending strong {
+  color: #f0c45a;
+}
+
+.summary-card.approved strong {
+  color: #54c78a;
+}
+
+.summary-card.rejected strong {
+  color: #ef6868;
+}
