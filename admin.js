@@ -131,6 +131,14 @@ function render() {
     activeFilter === "all" || b.status === activeFilter
   );
 
+    document.querySelector("#countPending").textContent =
+    allBookings.filter(b => b.status === "pending").length;
+
+  document.querySelector("#countApproved").textContent =
+    allBookings.filter(b => b.status === "approved").length;
+
+  document.querySelector("#countRejected").textContent =
+    allBookings.filter(b => b.status === "rejected").length;
   if (!items.length) {
     bookingList.innerHTML =
       '<p class="muted">Tiada tempahan dalam kategori ini.</p>';
